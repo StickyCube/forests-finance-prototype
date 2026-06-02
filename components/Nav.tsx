@@ -11,10 +11,7 @@ type NavItem =
 const navItems: NavItem[] = [
   { type: 'link', label: 'About', href: '/about' },
   {
-    type: 'dropdown', label: 'Data', items: [
-      { label: 'Agriculture & Forestry', href: '/data/agriculture-forestry' },
-      { label: 'Mining', href: '/data/mining' },
-    ],
+    type: 'link', label: 'Data', href: '/data',
   },
   {
     type: 'dropdown', label: 'Resources', items: [
@@ -114,8 +111,7 @@ export default function Nav() {
         {menuOpen && (
           <div className="md:hidden pb-4 flex flex-col gap-3 text-sm font-medium border-t border-white/20 pt-4">
             <Link href="/about" onClick={() => setMenuOpen(false)}>About</Link>
-            <Link href="/data/agriculture-forestry" onClick={() => setMenuOpen(false)}>Agriculture &amp; Forestry</Link>
-            <Link href="/data/mining" onClick={() => setMenuOpen(false)}>Mining</Link>
+            <Link href="/data" onClick={() => setMenuOpen(false)}>Data</Link>
             <Link href="/downloads" onClick={() => setMenuOpen(false)}>Downloads</Link>
             <Link href="/methodology" onClick={() => setMenuOpen(false)}>Methodology</Link>
             <Link href="/blogs?type=publication" onClick={() => setMenuOpen(false)}>Reports</Link>

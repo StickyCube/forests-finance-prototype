@@ -10,14 +10,14 @@ const getStartedItems = [
     title: 'Track financial flows',
     desc: 'Follow the money from global banks and investors to companies driving deforestation across seven commodity sectors',
     bg: '#1a3a2a',
-    href: '/data/agriculture-forestry',
+    href: '/data',
   },
   {
     icon: '📊',
     title: 'Assess bank and investor policies',
     desc: 'See how financial institutions score on environmental, social and governance policies linked to forest-risk',
     bg: '#3B6D11',
-    href: '/data/mining',
+    href: '/data',
   },
   {
     icon: '🌍',
@@ -118,7 +118,7 @@ export default function HomePage() {
         </h1>
         <div className="flex gap-4 flex-wrap">
           <a
-            href="/data/agriculture-forestry"
+            href="/data"
             className="bg-[#3B6D11] text-white px-6 py-3 rounded font-semibold hover:bg-[#2d5409] transition-colors"
           >
             Explore the Data
@@ -195,7 +195,7 @@ export default function HomePage() {
               Agriculture, beef, soy, palm oil, pulp &amp; paper, rubber and timber sectors across Southeast Asia, Central &amp; West Africa, and South America
             </p>
             <a
-              href="/data/agriculture-forestry"
+              href="/data"
               className="inline-block bg-[#1a3a2a] text-white font-semibold text-sm px-5 py-2.5 rounded hover:bg-[#2d5c3f] transition-colors"
             >
               Explore Agriculture &amp; Forestry →
@@ -214,7 +214,7 @@ export default function HomePage() {
               Transition mineral mining — copper, lithium, cobalt, nickel and gold — and the financial flows connecting institutions to forest-risk operations
             </p>
             <a
-              href="/data/mining"
+              href="/data"
               className="inline-block bg-[#e87722] text-white font-semibold text-sm px-5 py-2.5 rounded hover:bg-[#cf6a1a] transition-colors"
             >
               Explore Mining →

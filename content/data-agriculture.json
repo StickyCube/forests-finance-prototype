@@ -38,14 +38,21 @@
     { "name": "Citigroup", "flag": "🇺🇸", "credit": 3900, "investment": 1600, "environment": 44, "social": 41, "governance": 47 },
     { "name": "JPMorgan", "flag": "🇺🇸", "credit": 3600, "investment": 1400, "environment": 40, "social": 38, "governance": 43 }
   ],
-  "riskiestCompanies": [
-    { "name": "JBS", "flag": "🇧🇷", "sector": "Beef", "totalFinance": 18400, "risk": "VERY HIGH" },
-    { "name": "Wilmar International", "flag": "🇸🇬", "sector": "Palm Oil", "totalFinance": 14200, "risk": "VERY HIGH" },
-    { "name": "Cargill", "flag": "🇺🇸", "sector": "Soy", "totalFinance": 12800, "risk": "HIGH" },
-    { "name": "Asia Pulp & Paper", "flag": "🇮🇩", "sector": "Pulp & Paper", "totalFinance": 9600, "risk": "VERY HIGH" },
-    { "name": "IOI Group", "flag": "🇲🇾", "sector": "Palm Oil", "totalFinance": 8900, "risk": "HIGH" },
-    { "name": "Marfrig", "flag": "🇧🇷", "sector": "Beef", "totalFinance": 7400, "risk": "HIGH" },
-    { "name": "Golden Agri-Resources", "flag": "🇸🇬", "sector": "Palm Oil", "totalFinance": 6800, "risk": "HIGH" },
-    { "name": "APRIL Group", "flag": "🇮🇩", "sector": "Pulp & Paper", "totalFinance": 5900, "risk": "VERY HIGH" }
+  "highRiskCompanies": [
+    { "name": "JBS", "flag": "🇧🇷", "commodities": ["Beef", "Soy"], "regions": ["South America"], "credit": 14200, "investment": 4200, "risk": "VERY HIGH" },
+    { "name": "Wilmar International", "flag": "🇸🇬", "commodities": ["Palm Oil", "Rubber"], "regions": ["Southeast Asia"], "credit": 11800, "investment": 2400, "risk": "VERY HIGH" },
+    { "name": "Cargill", "flag": "🇺🇸", "commodities": ["Soy", "Beef", "Palm Oil"], "regions": ["South America", "Southeast Asia"], "credit": 9600, "investment": 3200, "risk": "HIGH" },
+    { "name": "Asia Pulp & Paper", "flag": "🇮🇩", "commodities": ["Pulp & Paper", "Timber"], "regions": ["Southeast Asia"], "credit": 7400, "investment": 2200, "risk": "VERY HIGH" },
+    { "name": "IOI Group", "flag": "🇲🇾", "commodities": ["Palm Oil"], "regions": ["Southeast Asia"], "credit": 6800, "investment": 2100, "risk": "HIGH" },
+    { "name": "Marfrig", "flag": "🇧🇷", "commodities": ["Beef"], "regions": ["South America"], "credit": 6200, "investment": 1200, "risk": "HIGH" },
+    { "name": "Golden Agri-Resources", "flag": "🇸🇬", "commodities": ["Palm Oil"], "regions": ["Southeast Asia"], "credit": 5800, "investment": 1000, "risk": "HIGH" },
+    { "name": "APRIL Group", "flag": "🇮🇩", "commodities": ["Pulp & Paper"], "regions": ["Southeast Asia"], "credit": 5100, "investment": 800, "risk": "VERY HIGH" },
+    { "name": "Minerva Foods", "flag": "🇧🇷", "commodities": ["Beef"], "regions": ["South America"], "credit": 4600, "investment": 700, "risk": "HIGH" },
+    { "name": "BRF", "flag": "🇧🇷", "commodities": ["Soy", "Beef"], "regions": ["South America"], "credit": 4200, "investment": 900, "risk": "HIGH" },
+    { "name": "Bumitama Agri", "flag": "🇮🇩", "commodities": ["Palm Oil"], "regions": ["Southeast Asia"], "credit": 3800, "investment": 600, "risk": "VERY HIGH" },
+    { "name": "Olam Group", "flag": "🇸🇬", "commodities": ["Palm Oil", "Rubber", "Timber"], "regions": ["Southeast Asia", "Central & West Africa"], "credit": 3600, "investment": 1100, "risk": "HIGH" },
+    { "name": "Suzano", "flag": "🇧🇷", "commodities": ["Pulp & Paper", "Timber"], "regions": ["South America"], "credit": 3200, "investment": 1400, "risk": "HIGH" },
+    { "name": "Astra Agro Lestari", "flag": "🇮🇩", "commodities": ["Palm Oil"], "regions": ["Southeast Asia"], "credit": 2900, "investment": 500, "risk": "HIGH" },
+    { "name": "Congolaise Ind. du Bois", "flag": "🇨🇬", "commodities": ["Timber"], "regions": ["Central & West Africa"], "credit": 2400, "investment": 300, "risk": "VERY HIGH" }
   ]
 }

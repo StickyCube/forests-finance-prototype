@@ -38,14 +38,21 @@
     { "name": "CITIC", "flag": "🇨🇳", "credit": 3800, "investment": 800, "environment": 28, "social": 24, "governance": 31 },
     { "name": "Bank of China", "flag": "🇨🇳", "credit": 3200, "investment": 700, "environment": 25, "social": 22, "governance": 28 }
   ],
-  "riskiestCompanies": [
-    { "name": "Vale", "flag": "🇧🇷", "sector": "Iron Ore / Nickel", "totalFinance": 22100, "risk": "VERY HIGH" },
-    { "name": "Glencore", "flag": "🇨🇭", "sector": "Copper / Cobalt", "totalFinance": 19400, "risk": "VERY HIGH" },
-    { "name": "Freeport-McMoRan", "flag": "🇺🇸", "sector": "Copper / Gold", "totalFinance": 14800, "risk": "HIGH" },
-    { "name": "Anglo American", "flag": "🇬🇧", "sector": "Copper / Platinum", "totalFinance": 12600, "risk": "HIGH" },
-    { "name": "Newmont", "flag": "🇺🇸", "sector": "Gold", "totalFinance": 9800, "risk": "HIGH" },
-    { "name": "Barrick Gold", "flag": "🇨🇦", "sector": "Gold", "totalFinance": 8700, "risk": "HIGH" },
-    { "name": "Norilsk Nickel", "flag": "🇷🇺", "sector": "Nickel / Copper", "totalFinance": 7400, "risk": "VERY HIGH" },
-    { "name": "Lithium Americas", "flag": "🇨🇦", "sector": "Lithium", "totalFinance": 4200, "risk": "HIGH" }
+  "highRiskCompanies": [
+    { "name": "Vale", "flag": "🇧🇷", "commodities": ["Iron Ore", "Nickel"], "regions": ["South America"], "credit": 18200, "investment": 3900, "risk": "VERY HIGH" },
+    { "name": "Glencore", "flag": "🇨🇭", "commodities": ["Copper", "Cobalt"], "regions": ["Central & West Africa", "South America"], "credit": 15600, "investment": 3800, "risk": "VERY HIGH" },
+    { "name": "Freeport-McMoRan", "flag": "🇺🇸", "commodities": ["Copper", "Gold"], "regions": ["Southeast Asia", "South America"], "credit": 12100, "investment": 2700, "risk": "HIGH" },
+    { "name": "Anglo American", "flag": "🇬🇧", "commodities": ["Copper", "Nickel"], "regions": ["South America", "Central & West Africa"], "credit": 10400, "investment": 2200, "risk": "HIGH" },
+    { "name": "Newmont", "flag": "🇺🇸", "commodities": ["Gold"], "regions": ["South America", "Central & West Africa"], "credit": 8100, "investment": 1700, "risk": "HIGH" },
+    { "name": "Barrick Gold", "flag": "🇨🇦", "commodities": ["Gold"], "regions": ["Central & West Africa", "South America"], "credit": 7200, "investment": 1500, "risk": "HIGH" },
+    { "name": "Norilsk Nickel", "flag": "🇷🇺", "commodities": ["Nickel", "Copper"], "regions": ["Southeast Asia"], "credit": 6800, "investment": 600, "risk": "VERY HIGH" },
+    { "name": "Lithium Americas", "flag": "🇨🇦", "commodities": ["Lithium"], "regions": ["South America"], "credit": 3800, "investment": 400, "risk": "HIGH" },
+    { "name": "Ivanhoe Mines", "flag": "🇨🇦", "commodities": ["Copper", "Cobalt"], "regions": ["Central & West Africa"], "credit": 3400, "investment": 800, "risk": "VERY HIGH" },
+    { "name": "First Quantum Minerals", "flag": "🇨🇦", "commodities": ["Copper"], "regions": ["Central & West Africa", "South America"], "credit": 3100, "investment": 700, "risk": "HIGH" },
+    { "name": "Kinross Gold", "flag": "🇨🇦", "commodities": ["Gold"], "regions": ["Central & West Africa", "South America"], "credit": 2800, "investment": 500, "risk": "HIGH" },
+    { "name": "ERG (Eurasian Resources)", "flag": "🇰🇿", "commodities": ["Cobalt", "Copper"], "regions": ["Central & West Africa"], "credit": 2500, "investment": 300, "risk": "VERY HIGH" },
+    { "name": "Albemarle", "flag": "🇺🇸", "commodities": ["Lithium"], "regions": ["South America"], "credit": 2200, "investment": 900, "risk": "HIGH" },
+    { "name": "Sigma Lithium", "flag": "🇧🇷", "commodities": ["Lithium"], "regions": ["South America"], "credit": 1800, "investment": 400, "risk": "HIGH" },
+    { "name": "Societe Miniere de Bisunzu", "flag": "🇨🇩", "commodities": ["Cobalt"], "regions": ["Central & West Africa"], "credit": 1400, "investment": 200, "risk": "VERY HIGH" }
   ]
 }

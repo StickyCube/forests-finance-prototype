@@ -14,8 +14,7 @@ export default function Footer() {
           <div>
             <p className="font-semibold mb-3 text-sm uppercase tracking-widest text-white/60">Data</p>
             <ul className="space-y-2 text-sm text-white/80">
-              <li><Link href="/data/agriculture-forestry" className="hover:text-white transition-colors">Agriculture &amp; Forestry</Link></li>
-              <li><Link href="/data/mining" className="hover:text-white transition-colors">Mining</Link></li>
+              <li><Link href="/data" className="hover:text-white transition-colors">Data</Link></li>
             </ul>
           </div>
           <div>
