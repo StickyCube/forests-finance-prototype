@@ -116,6 +116,17 @@ export default function HomePage() {
         >
           TRACKING THE ROLE OF FINANCE IN DEFORESTATION
         </h1>
+        <div className="flex flex-wrap items-baseline gap-3 mb-8">
+          <span
+            className="font-barlow font-extrabold text-[#3B6D11] leading-none"
+            style={{ fontSize: 'clamp(36px, 5vw, 64px)', fontFamily: 'var(--font-barlow)' }}
+          >
+            $450 billion
+          </span>
+          <span className="text-white/80 text-lg leading-snug max-w-xl">
+            in high-risk finance to sectors driving deforestation since the Paris Agreement
+          </span>
+        </div>
         <div className="flex gap-4 flex-wrap">
           <a
             href="/data"
@@ -131,6 +142,12 @@ export default function HomePage() {
           </a>
         </div>
       </section>
+
+      <div className="bg-[#111111] py-4 px-6 text-center">
+        <p className="text-white text-base">
+          Connecting banks and investors to the harmful impacts of their financing to hold them to account.
+        </p>
+      </div>
 
       {/* Stats strip */}
       <section className="bg-[#EAF3DE] py-10 px-4">

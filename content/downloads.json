@@ -1,10 +1,10 @@
 [
   {
     "id": "1",
-    "title": "Forest & Finance Database — Full Dataset 2016–2024",
+    "title": "Forest & Finance Database — Agriculture & Forestry Dataset 2016–2024",
     "fileType": "CSV",
-    "description": "Complete transaction-level database of financial flows to forest-risk commodity companies. Covers 300+ financial institutions and 350+ companies across all forest-risk sectors.",
-    "topic": "Agriculture & Forestry",
+    "description": "Complete transaction-level database of financial flows to agriculture and forestry companies. Covers soy, palm oil, cattle, timber, pulp & paper and rubber across 300+ financial institutions.",
+    "topic": "agriculture",
     "category": "dataset",
     "date": "2024-11-01"
   },
@@ -12,45 +12,99 @@
     "id": "2",
     "title": "Mining Finance Dataset 2018–2024",
     "fileType": "CSV",
-    "description": "Lending, underwriting and investment data for companies operating mining concessions in tropical forest regions. Includes company-level breakdowns.",
-    "topic": "Mining",
+    "description": "Lending, underwriting and investment data for companies operating mining concessions in tropical forest regions. Covers copper, lithium, cobalt, nickel and gold.",
+    "topic": "mining",
     "category": "dataset",
     "date": "2024-09-15"
   },
   {
     "id": "3",
+    "title": "Agriculture & Forestry Policy Assessment Dataset 2024",
+    "fileType": "CSV",
+    "description": "Scored policy assessment data for 150+ financial institutions with exposure to agriculture and forestry sectors. Machine-readable format with full indicator breakdowns.",
+    "topic": "agriculture-policy",
+    "category": "dataset",
+    "date": "2024-10-10"
+  },
+  {
+    "id": "4",
+    "title": "Mining Policy Assessment Dataset 2024",
+    "fileType": "CSV",
+    "description": "Scored policy assessment data for 120+ financial institutions with exposure to mining in tropical forest regions. Includes indicator-level scores for environment, social and governance.",
+    "topic": "mining-policy",
+    "category": "dataset",
+    "date": "2024-09-20"
+  },
+  {
+    "id": "5",
     "title": "Soft Commodities Finance Report 2024",
     "fileType": "PDF",
     "description": "Annual overview of financial flows to soy, palm oil, cattle and timber companies. Includes ranking of top financiers and trend analysis.",
-    "topic": "Agriculture & Forestry",
+    "topic": "agriculture",
     "category": "report",
     "date": "2024-10-20"
   },
   {
-    "id": "4",
-    "title": "Financial Institution Policy Assessment 2024",
+    "id": "6",
+    "title": "Mining Finance Report 2024",
     "fileType": "PDF",
-    "description": "Scored assessment of 150 financial institutions' no-deforestation policies across all forest-risk sectors. Methodology note included.",
-    "topic": "Agriculture & Forestry",
+    "description": "Annual overview of financial flows to mining companies in tropical forest regions. Includes sector breakdowns, financier rankings, and five-year trend analysis.",
+    "topic": "mining",
+    "category": "report",
+    "date": "2024-09-01"
+  },
+  {
+    "id": "7",
+    "title": "Financial Institution Policy Assessment Report 2024 — Agriculture & Forestry",
+    "fileType": "PDF",
+    "description": "Scored assessment of 150 financial institutions' no-deforestation policies across agriculture and forestry sectors. Includes institution profiles and sector-level findings.",
+    "topic": "agriculture-policy",
     "category": "report",
     "date": "2024-08-05"
   },
   {
-    "id": "5",
-    "title": "Data Collection Methodology",
+    "id": "8",
+    "title": "Financial Institution Policy Assessment Report 2024 — Mining",
     "fileType": "PDF",
-    "description": "Detailed explanation of our data collection process, sources, inclusion criteria, and how financial flows are attributed to companies and sectors.",
-    "topic": "Agriculture & Forestry",
+    "description": "Assessment of 120 financial institutions' environmental and social policies for mining operations in tropical forest regions.",
+    "topic": "mining-policy",
+    "category": "report",
+    "date": "2024-08-20"
+  },
+  {
+    "id": "9",
+    "title": "Finance Data Methodology — Agriculture & Forestry",
+    "fileType": "PDF",
+    "description": "Detailed explanation of our data collection process for the agriculture and forestry finance database, including sources, inclusion criteria, and attribution methodology.",
+    "topic": "agriculture",
     "category": "methodology",
     "date": "2024-11-01"
   },
   {
-    "id": "6",
-    "title": "Policy Assessment Scoring Methodology",
+    "id": "10",
+    "title": "Finance Data Methodology — Mining",
     "fileType": "PDF",
-    "description": "Full methodology for our financial institution policy scoring framework, including indicator definitions, scoring rubrics and aggregation approach.",
-    "topic": "Agriculture & Forestry",
+    "description": "Methodology for the mining finance database, covering source data, company inclusion criteria, sector definitions, and financial flow attribution.",
+    "topic": "mining",
+    "category": "methodology",
+    "date": "2024-09-15"
+  },
+  {
+    "id": "11",
+    "title": "Policy Assessment Methodology — Agriculture & Forestry",
+    "fileType": "PDF",
+    "description": "Full methodology for the agriculture and forestry policy scoring framework, including indicator definitions, scoring rubrics, and aggregation approach.",
+    "topic": "agriculture-policy",
     "category": "methodology",
     "date": "2024-08-01"
+  },
+  {
+    "id": "12",
+    "title": "Policy Assessment Methodology — Mining",
+    "fileType": "PDF",
+    "description": "Full methodology for the mining policy scoring framework, including indicator definitions and the environmental, social and governance scoring rubric.",
+    "topic": "mining-policy",
+    "category": "methodology",
+    "date": "2024-08-15"
   }
 ]

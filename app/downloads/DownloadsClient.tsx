@@ -1,5 +1,6 @@
 'use client'
 import { useState } from 'react'
+import { useSearchParams, useRouter } from 'next/navigation'
 import allDownloads from '@/content/downloads.json'
 
 const filters = ['All', 'Datasets', 'Reports', 'Methodology', 'Agriculture & Forestry', 'Mining']
@@ -137,16 +138,43 @@ function DownloadModal({ item, onClose }: { item: Download; onClose: () => void 
 }
 
 export default function DownloadsClient() {
-  const [active, setActive] = useState('All')
+  const searchParams = useSearchParams()
+  const router = useRouter()
   const [gateItem, setGateItem] = useState<Download | null>(null)
 
+  // URL params from nav links (category + topic) take precedence over pill filter
+  const urlCategory = searchParams.get('category')
+  const urlTopic = searchParams.get('topic')
+  const urlFilter = searchParams.get('filter') || 'All'
+
+  // Determine which pill appears active
+  const activePill = (() => {
+    if (urlCategory === 'dataset') return 'Datasets'
+    if (urlCategory === 'methodology') return 'Methodology'
+    if (urlCategory === 'report') return 'Reports'
+    return urlFilter
+  })()
+
+  const setPill = (f: string) => {
+    const p = new URLSearchParams()
+    if (f !== 'All') p.set('filter', f)
+    router.push(`?${p.toString()}`)
+  }
+
   const filtered = allDownloads.filter(d => {
-    if (active === 'All') return true
-    if (active === 'Datasets') return d.category === 'dataset'
-    if (active === 'Reports') return d.category === 'report'
-    if (active === 'Methodology') return d.category === 'methodology'
-    if (active === 'Agriculture & Forestry') return d.topic === 'Agriculture & Forestry'
-    if (active === 'Mining') return d.topic === 'Mining'
+    // If nav-style category+topic params are present, filter by both
+    if (urlCategory || urlTopic) {
+      const catMatch = !urlCategory || d.category === urlCategory
+      const topicMatch = !urlTopic || d.topic === urlTopic
+      return catMatch && topicMatch
+    }
+    // Otherwise use pill filter
+    if (urlFilter === 'All') return true
+    if (urlFilter === 'Datasets') return d.category === 'dataset'
+    if (urlFilter === 'Reports') return d.category === 'report'
+    if (urlFilter === 'Methodology') return d.category === 'methodology'
+    if (urlFilter === 'Agriculture & Forestry') return d.topic === 'agriculture' || d.topic === 'agriculture-policy'
+    if (urlFilter === 'Mining') return d.topic === 'mining' || d.topic === 'mining-policy'
     return true
   })
 
@@ -156,9 +184,9 @@ export default function DownloadsClient() {
         {filters.map(f => (
           <button
             key={f}
-            onClick={() => setActive(f)}
+            onClick={() => setPill(f)}
             className={`text-sm px-4 py-1.5 rounded-full border transition-colors ${
-              active === f
+              activePill === f
                 ? 'bg-[#1a3a2a] text-white border-[#1a3a2a]'
                 : 'bg-white text-gray-600 border-gray-300 hover:border-[#3B6D11]'
             }`}

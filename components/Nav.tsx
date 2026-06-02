@@ -7,15 +7,38 @@ type DropdownItem = { label: string; href: string }
 type NavItem =
   | { type: 'link'; label: string; href: string }
   | { type: 'dropdown'; label: string; items: DropdownItem[] }
+  | { type: 'grouped-dropdown'; label: string; groups: { label: string; items: DropdownItem[] }[] }
 
 const navItems: NavItem[] = [
   { type: 'link', label: 'About', href: '/about' },
   {
-    type: 'link', label: 'Data', href: '/data',
+    type: 'grouped-dropdown',
+    label: 'Data',
+    groups: [
+      {
+        label: 'Explore the Data',
+        items: [
+          { label: 'Agriculture & Forestry', href: '/data' },
+          { label: 'Mining', href: '/data' },
+        ],
+      },
+      {
+        label: 'Downloads',
+        items: [
+          { label: 'Mining Finance Data', href: '/downloads?category=dataset&topic=mining' },
+          { label: 'Agriculture & Forestry Finance Data', href: '/downloads?category=dataset&topic=agriculture' },
+          { label: 'Mining Policy Assessment', href: '/downloads?category=dataset&topic=mining-policy' },
+          { label: 'Agriculture & Forestry Policy Assessment', href: '/downloads?category=dataset&topic=agriculture-policy' },
+          { label: 'Finance Data Methodology — Mining', href: '/downloads?category=methodology&topic=mining' },
+          { label: 'Finance Data Methodology — Agriculture & Forestry', href: '/downloads?category=methodology&topic=agriculture' },
+          { label: 'Policy Assessment Methodology — Agriculture & Forestry', href: '/downloads?category=methodology&topic=agriculture-policy' },
+          { label: 'Policy Assessment Methodology — Mining', href: '/downloads?category=methodology&topic=mining-policy' },
+        ],
+      },
+    ],
   },
   {
     type: 'dropdown', label: 'Resources', items: [
-      { label: 'Downloads', href: '/downloads' },
       { label: 'Methodology', href: '/methodology' },
       { label: 'Reports', href: '/blogs?type=publication' },
     ],
@@ -60,6 +83,48 @@ export default function Nav() {
                   </Link>
                 )
               }
+
+              if (item.type === 'grouped-dropdown') {
+                const allItems = item.groups.flatMap(g => g.items)
+                const isActive = allItems.some(i => pathname.startsWith(i.href.split('?')[0]))
+                return (
+                  <div
+                    key={item.label}
+                    className="relative"
+                    onMouseEnter={() => setOpenDropdown(item.label)}
+                    onMouseLeave={() => setOpenDropdown(null)}
+                  >
+                    <button className={`flex items-center gap-1 hover:text-white/70 transition-colors ${isActive ? 'underline underline-offset-4' : ''}`}>
+                      {item.label}
+                      <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
+                      </svg>
+                    </button>
+                    {openDropdown === item.label && (
+                      <div className="absolute top-full left-0 mt-1 bg-white text-[#111111] rounded shadow-lg py-2 min-w-[320px]">
+                        {item.groups.map(group => (
+                          <div key={group.label}>
+                            <p className="text-[10px] font-bold uppercase tracking-widest text-gray-400 px-4 pt-3 pb-1">
+                              {group.label}
+                            </p>
+                            {group.items.map(sub => (
+                              <Link
+                                key={sub.href + sub.label}
+                                href={sub.href}
+                                className="block px-4 py-2 hover:bg-gray-100 text-sm"
+                              >
+                                {sub.label}
+                              </Link>
+                            ))}
+                          </div>
+                        ))}
+                      </div>
+                    )}
+                  </div>
+                )
+              }
+
+              // regular dropdown
               const isActive = item.items.some(i => pathname.startsWith(i.href.split('?')[0]))
               return (
                 <div
@@ -111,8 +176,18 @@ export default function Nav() {
         {menuOpen && (
           <div className="md:hidden pb-4 flex flex-col gap-3 text-sm font-medium border-t border-white/20 pt-4">
             <Link href="/about" onClick={() => setMenuOpen(false)}>About</Link>
-            <Link href="/data" onClick={() => setMenuOpen(false)}>Data</Link>
-            <Link href="/downloads" onClick={() => setMenuOpen(false)}>Downloads</Link>
+            {/* Data — flattened */}
+            <span className="text-white/50 text-xs uppercase tracking-widest mt-1">Data</span>
+            <Link href="/data" onClick={() => setMenuOpen(false)}>Agriculture &amp; Forestry</Link>
+            <Link href="/data" onClick={() => setMenuOpen(false)}>Mining</Link>
+            <Link href="/downloads?category=dataset&topic=mining" onClick={() => setMenuOpen(false)}>Mining Finance Data</Link>
+            <Link href="/downloads?category=dataset&topic=agriculture" onClick={() => setMenuOpen(false)}>Agriculture &amp; Forestry Finance Data</Link>
+            <Link href="/downloads?category=dataset&topic=mining-policy" onClick={() => setMenuOpen(false)}>Mining Policy Assessment</Link>
+            <Link href="/downloads?category=dataset&topic=agriculture-policy" onClick={() => setMenuOpen(false)}>Agriculture &amp; Forestry Policy Assessment</Link>
+            <Link href="/downloads?category=methodology&topic=mining" onClick={() => setMenuOpen(false)}>Finance Data Methodology — Mining</Link>
+            <Link href="/downloads?category=methodology&topic=agriculture" onClick={() => setMenuOpen(false)}>Finance Data Methodology — Agriculture &amp; Forestry</Link>
+            <Link href="/downloads?category=methodology&topic=agriculture-policy" onClick={() => setMenuOpen(false)}>Policy Assessment Methodology — Agriculture &amp; Forestry</Link>
+            <Link href="/downloads?category=methodology&topic=mining-policy" onClick={() => setMenuOpen(false)}>Policy Assessment Methodology — Mining</Link>
             <Link href="/methodology" onClick={() => setMenuOpen(false)}>Methodology</Link>
             <Link href="/blogs?type=publication" onClick={() => setMenuOpen(false)}>Reports</Link>
             <Link href="/blogs" onClick={() => setMenuOpen(false)}>All Insights</Link>

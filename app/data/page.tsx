@@ -290,6 +290,9 @@ export default function DataPage() {
         {/* Section 1 — Banks & Investors side by side */}
         <section id="banks-investors">
           <SectionDivider />
+          <p className="text-[#444444] text-sm leading-relaxed mb-8 max-w-3xl">
+            This research maps financial flows from banks and investors to over 300 companies driving tropical deforestation. Rankings cover banks providing credit and underwriting, and investors holding bonds and shares.
+          </p>
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 mt-8">
             <div>
               <BarlowH2>Top Banks</BarlowH2>
@@ -319,6 +322,9 @@ export default function DataPage() {
                 onChange={(v) => setPolicyView(v as 'Banks' | 'Investors')}
               />
             </div>
+            <p className="text-[#444444] text-sm leading-relaxed mb-6 max-w-3xl">
+              See how the largest banks and investors enabling forest-risk sectors score on their Environmental, Social and Governance policies — assessed for key forest-risk sectors and ordered by size of their exposure.
+            </p>
             {/* Legend */}
             <div className="flex flex-wrap gap-4 mb-6">
               {[
@@ -349,6 +355,9 @@ export default function DataPage() {
           <SectionDivider />
           <div className="mt-8">
             <BarlowH2>High Risk Companies</BarlowH2>
+            <p className="text-[#444444] text-sm leading-relaxed mb-6 max-w-3xl">
+              These companies are among the most heavily financed in sectors directly linked to tropical deforestation and human rights abuses. Finance flowing to these companies connects global banks to destruction on the ground.
+            </p>
             {/* Column headers */}
             <div className="flex items-center gap-3 mb-1 pb-1 border-b border-gray-300 text-xs font-bold text-gray-500 uppercase">
               <span className="w-6 shrink-0">#</span>
@@ -395,6 +404,33 @@ export default function DataPage() {
           </div>
         </section>
       </div>
+
+      {/* Take Action banner */}
+      <section className="bg-[#1a3a2a] text-white px-6 lg:px-20 py-16 mt-8">
+        <h2
+          className="font-extrabold uppercase text-white leading-tight mb-2"
+          style={{ fontFamily: 'var(--font-barlow)', fontSize: 'clamp(36px, 5vw, 72px)' }}
+        >
+          VOLUNTARY ACTION HAS FAILED.
+        </h2>
+        <h3
+          className="font-extrabold uppercase text-white leading-tight mb-6"
+          style={{ fontFamily: 'var(--font-barlow)', fontSize: 'clamp(22px, 3vw, 44px)' }}
+        >
+          IT&apos;S TIME TO REGULATE FINANCE AND HOLD THEM ACCOUNTABLE.
+        </h3>
+        <p className="text-white/80 text-base mb-8 max-w-xl">
+          Add your voice and demand banks and investors stop financing deforestation.
+        </p>
+        <div className="flex gap-4 flex-wrap">
+          <a href="/campaigns" className="bg-[#e87722] text-white font-bold px-6 py-3 rounded hover:bg-[#cf6a1a] transition-colors">
+            Take Action
+          </a>
+          <a href="/contact" className="border border-white text-white font-bold px-6 py-3 rounded hover:bg-white/10 transition-colors">
+            Contact the Coalition
+          </a>
+        </div>
+      </section>
     </div>
   )
 }

@@ -6,6 +6,7 @@
     "date": "2024-11-15",
     "excerpt": "Despite pledges made at COP26, our latest analysis shows that financial flows to companies linked to Amazon deforestation remain stubbornly high, with $48bn tracked in 2023 alone.",
     "image": "https://picsum.photos/seed/amazon/800/450",
+    "featured": true,
     "tags": { "type": "Publications", "topic": "Soft Commodities", "region": "South America" }
   },
   {
@@ -15,6 +16,7 @@
     "date": "2024-10-03",
     "excerpt": "New data reveals that lending to palm oil companies in Indonesia and Malaysia increased by 12% year-on-year, despite voluntary commitments from leading financiers.",
     "image": "https://picsum.photos/seed/palmoil/800/450",
+    "featured": true,
     "tags": { "type": "Impact Cases", "topic": "Soft Commodities", "region": "Southeast Asia" }
   },
   {
@@ -24,6 +26,7 @@
     "date": "2024-08-22",
     "excerpt": "The Congo Basin hosts the world's second-largest tropical forest. Our investigation traces the financial chains connecting European banks to mining concessions eating into its edges.",
     "image": "https://picsum.photos/seed/congo/800/450",
+    "featured": false,
     "tags": { "type": "Publications", "topic": "Mining", "region": "Central & West Africa" }
   },
   {
@@ -33,6 +36,47 @@
     "date": "2024-07-11",
     "excerpt": "The EUDR comes into force in December 2024. We break down what it means for financial institutions with exposure to cattle, soy, palm oil, timber, cocoa, coffee, and rubber.",
     "image": "https://picsum.photos/seed/eudr/800/450",
+    "featured": false,
     "tags": { "type": "Campaigns", "topic": "Policy", "region": "Global" }
+  },
+  {
+    "id": "5",
+    "title": "Earth Day Message To Bank Of America, Citi And JPMorgan Chase: Protect The Amazon",
+    "slug": "earth-day-message-protect-amazon",
+    "date": "2026-04-22",
+    "excerpt": "The Forests & Finance coalition delivered a petition signed by tens of thousands of people to major Wall Street banks demanding an end to Amazon deforestation financing.",
+    "image": "https://picsum.photos/seed/earthday/800/450",
+    "featured": false,
+    "tags": { "type": "News", "topic": "Banking", "region": "South America" }
+  },
+  {
+    "id": "6",
+    "title": "Banking On The Amazon",
+    "slug": "banking-on-the-amazon",
+    "date": "2026-04-20",
+    "excerpt": "In a world on fire, a surprising bit of good news arrived early this year when we learned that deforestation in the Brazilian Amazon is declining — but the finance fuelling it is not.",
+    "image": "https://picsum.photos/seed/bankingamazon/800/450",
+    "featured": false,
+    "tags": { "type": "News", "topic": "Banking", "region": "South America" }
+  },
+  {
+    "id": "7",
+    "title": "Global Banks Remain Silent On Link To Project Contested By Indigenous People In The Amazon",
+    "slug": "global-banks-silent-indigenous-amazon",
+    "date": "2026-03-09",
+    "excerpt": "Indigenous communities in the Amazon are fighting a major infrastructure project — and the global banks financing it refuse to respond.",
+    "image": "https://picsum.photos/seed/indigenous/800/450",
+    "featured": false,
+    "tags": { "type": "Impact Cases", "topic": "Banking", "region": "South America" }
+  },
+  {
+    "id": "8",
+    "title": "Palm Oil Finance In Southeast Asia: A 2024 Update",
+    "slug": "palm-oil-finance-sea-2024",
+    "date": "2024-10-03",
+    "excerpt": "New data reveals that lending to palm oil companies in Indonesia and Malaysia increased by 12% year-on-year, despite voluntary commitments from leading financiers.",
+    "image": "https://picsum.photos/seed/palmoilsea/800/450",
+    "featured": false,
+    "tags": { "type": "Impact Cases", "topic": "Soft Commodities", "region": "Southeast Asia" }
   }
 ]
