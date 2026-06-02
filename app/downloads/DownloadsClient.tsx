@@ -3,7 +3,7 @@ import { useState } from 'react'
 import { useSearchParams, useRouter } from 'next/navigation'
 import allDownloads from '@/content/downloads.json'
 
-const filters = ['All', 'Datasets', 'Reports', 'Methodology', 'Agriculture & Forestry', 'Mining']
+const filters = ['All', 'Datasets', 'Methodology', 'Reports', 'Agriculture & Forestry', 'Mining']
 
 const USE_CASES = [
   'Academic research',

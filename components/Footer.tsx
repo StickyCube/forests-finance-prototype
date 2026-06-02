@@ -12,27 +12,22 @@ export default function Footer() {
             </p>
           </div>
           <div>
-            <p className="font-semibold mb-3 text-sm uppercase tracking-widest text-white/60">Data</p>
+            <p className="font-semibold mb-3 text-sm uppercase tracking-widest text-white/60">Pages</p>
             <ul className="space-y-2 text-sm text-white/80">
+              <li><Link href="/about" className="hover:text-white transition-colors">About</Link></li>
               <li><Link href="/data" className="hover:text-white transition-colors">Data</Link></li>
+              <li><Link href="/campaigns" className="hover:text-white transition-colors">Campaigns</Link></li>
             </ul>
           </div>
           <div>
-            <p className="font-semibold mb-3 text-sm uppercase tracking-widest text-white/60">Resources</p>
+            <p className="font-semibold mb-3 text-sm uppercase tracking-widest text-white/60">&nbsp;</p>
             <ul className="space-y-2 text-sm text-white/80">
+              <li><Link href="/blogs" className="hover:text-white transition-colors">Insights</Link></li>
+              <li><Link href="/contact" className="hover:text-white transition-colors">Contact Us</Link></li>
               <li><Link href="/downloads" className="hover:text-white transition-colors">Downloads</Link></li>
-              <li><Link href="/methodology" className="hover:text-white transition-colors">Methodology</Link></li>
-              <li><Link href="/blogs?type=publication" className="hover:text-white transition-colors">Reports</Link></li>
             </ul>
           </div>
           <div>
-            <p className="font-semibold mb-3 text-sm uppercase tracking-widest text-white/60">Latest</p>
-            <ul className="space-y-2 text-sm text-white/80 mb-6">
-              <li><Link href="/blogs" className="hover:text-white transition-colors">All Insights</Link></li>
-              <li><Link href="/blogs?type=news" className="hover:text-white transition-colors">News</Link></li>
-              <li><Link href="/blogs?type=campaign" className="hover:text-white transition-colors">Campaigns</Link></li>
-              <li><Link href="/blogs?type=impact-case" className="hover:text-white transition-colors">Impact Cases</Link></li>
-            </ul>
             <p className="font-semibold mb-3 text-sm uppercase tracking-widest text-white/60">Follow Us</p>
             <div className="flex gap-4">
               {/* BlueSky */}

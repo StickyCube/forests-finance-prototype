@@ -106,5 +106,32 @@
     "topic": "mining-policy",
     "category": "methodology",
     "date": "2024-08-15"
+  },
+  {
+    "id": "13",
+    "title": "Banking on Biodiversity Collapse 2025",
+    "fileType": "PDF",
+    "description": "Our flagship annual report tracking $450 billion in finance to companies driving tropical deforestation. Includes bank-by-bank rankings, sector analysis and policy assessments.",
+    "topic": "agriculture",
+    "category": "report",
+    "date": "2025-03-15"
+  },
+  {
+    "id": "14",
+    "title": "Mining and Money: Financial Fault Lines in the Energy Transition",
+    "fileType": "PDF",
+    "description": "How the rush to finance transition minerals is funding environmental destruction and human rights abuses in tropical forest regions. Covers copper, lithium, cobalt, nickel and gold.",
+    "topic": "mining",
+    "category": "report",
+    "date": "2024-11-20"
+  },
+  {
+    "id": "15",
+    "title": "Regulating Finance for Biodiversity",
+    "fileType": "PDF",
+    "description": "Policy paper examining the case for mandatory regulation of financial institutions on biodiversity and deforestation. Reviews existing frameworks and proposes a model regulatory approach.",
+    "topic": "agriculture",
+    "category": "report",
+    "date": "2024-06-10"
   }
 ]
