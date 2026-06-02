@@ -148,16 +148,7 @@ export default function AboutPage() {
       </section>
 
       {/* CTA banner */}
-      <section className="bg-[#1a3a2a] text-white px-6 lg:px-20 py-16">
-        <h2
-          className="font-extrabold uppercase text-white leading-tight mb-4"
-          style={{ fontFamily: 'var(--font-barlow)', fontSize: 'clamp(28px, 4vw, 56px)' }}
-        >
-          WANT TO WORK WITH US?
-        </h2>
-        <p className="text-white/80 text-lg mb-8 max-w-xl">
-          Have questions about the data, want to collaborate, or looking to connect with the coalition?
-        </p>
+      <section className="bg-[#1a3a2a] text-white px-6 lg:px-20 py-12">
         <Link
           href="/contact"
           className="inline-block bg-[#e87722] text-white font-bold px-6 py-3 rounded hover:bg-[#cf6a1a] transition-colors"
