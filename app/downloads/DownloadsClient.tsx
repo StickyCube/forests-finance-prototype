@@ -178,8 +178,12 @@ export default function DownloadsClient() {
     return true
   })
 
+  const datasets = filtered.filter(d => d.category === 'dataset')
+  const rest = filtered.filter(d => d.category !== 'dataset')
+
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+      {/* Filter pills */}
       <div className="flex flex-wrap gap-2 mb-10">
         {filters.map(f => (
           <button
@@ -195,11 +199,45 @@ export default function DownloadsClient() {
           </button>
         ))}
       </div>
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-        {filtered.map(item => (
-          <DownloadCard key={item.id} item={item} onGateClick={setGateItem} />
-        ))}
-      </div>
+
+      {/* Datasets — 4-column grid */}
+      {datasets.length > 0 && (
+        <div className="mb-12">
+          <h2 className="text-xs font-bold uppercase tracking-widest text-gray-400 mb-4">Datasets</h2>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            {datasets.map(item => (
+              <DownloadCard key={item.id} item={item} onGateClick={setGateItem} />
+            ))}
+          </div>
+        </div>
+      )}
+
+      {/* Methodology & Reports — 3-column grid */}
+      {rest.length > 0 && (
+        <div>
+          {rest.some(d => d.category === 'methodology') && (
+            <div className="mb-10">
+              <h2 className="text-xs font-bold uppercase tracking-widest text-gray-400 mb-4">Methodology</h2>
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                {rest.filter(d => d.category === 'methodology').map(item => (
+                  <DownloadCard key={item.id} item={item} onGateClick={setGateItem} />
+                ))}
+              </div>
+            </div>
+          )}
+          {rest.some(d => d.category === 'report') && (
+            <div>
+              <h2 className="text-xs font-bold uppercase tracking-widest text-gray-400 mb-4">Reports</h2>
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                {rest.filter(d => d.category === 'report').map(item => (
+                  <DownloadCard key={item.id} item={item} onGateClick={setGateItem} />
+                ))}
+              </div>
+            </div>
+          )}
+        </div>
+      )}
+
       {gateItem && <DownloadModal item={gateItem} onClose={() => setGateItem(null)} />}
     </div>
   )
