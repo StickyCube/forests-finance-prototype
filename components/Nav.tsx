@@ -17,7 +17,6 @@ const navItems: NavItem[] = [
       { label: 'Download Open Data', href: '/downloads' },
     ],
   },
-  { type: 'link', label: 'Campaigns', href: '/campaigns' },
   {
     type: 'dropdown', label: 'Insights', items: [
       { label: 'All Insights', href: '/blogs' },
@@ -26,6 +25,7 @@ const navItems: NavItem[] = [
       { label: 'Impact Cases', href: '/blogs?type=Impact+Cases' },
     ],
   },
+  { type: 'link', label: 'Campaigns', href: '/campaigns' },
   { type: 'link', label: 'Contact Us', href: '/contact' },
 ]
 
@@ -114,11 +114,11 @@ export default function Nav() {
             <Link href="/data" onClick={() => setMenuOpen(false)}>Agriculture &amp; Forestry</Link>
             <Link href="/data" onClick={() => setMenuOpen(false)}>Metal &amp; Mineral Mining</Link>
             <Link href="/downloads" onClick={() => setMenuOpen(false)}>Download Open Data</Link>
-            <Link href="/campaigns" onClick={() => setMenuOpen(false)}>Campaigns</Link>
             <Link href="/blogs" onClick={() => setMenuOpen(false)}>All Insights</Link>
             <Link href="/blogs?type=News" onClick={() => setMenuOpen(false)}>News</Link>
             <Link href="/blogs?type=Publications" onClick={() => setMenuOpen(false)}>Publications</Link>
             <Link href="/blogs?type=Impact+Cases" onClick={() => setMenuOpen(false)}>Impact Cases</Link>
+            <Link href="/campaigns" onClick={() => setMenuOpen(false)}>Campaigns</Link>
             <Link href="/contact" onClick={() => setMenuOpen(false)}>Contact Us</Link>
           </div>
         )}

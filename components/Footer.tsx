@@ -8,20 +8,18 @@ export default function Footer() {
           <div>
             <p className="font-bold text-lg mb-2">Forests &amp; Finance</p>
             <p className="text-white/70 text-sm leading-relaxed">
-              Tracking financial flows linked to tropical deforestation across seven forest-risk sectors.
+              Tracking financial flows linked to commodity-driven tropical deforestation.
             </p>
           </div>
           <div>
-            <p className="font-semibold mb-3 text-sm uppercase tracking-widest text-white/60">Pages</p>
-            <ul className="space-y-2 text-sm text-white/80">
+            <ul className="space-y-2 text-sm text-white/80 mt-0">
               <li><Link href="/about" className="hover:text-white transition-colors">About</Link></li>
               <li><Link href="/data" className="hover:text-white transition-colors">Data</Link></li>
               <li><Link href="/campaigns" className="hover:text-white transition-colors">Campaigns</Link></li>
             </ul>
           </div>
           <div>
-            <p className="font-semibold mb-3 text-sm uppercase tracking-widest text-white/60">&nbsp;</p>
-            <ul className="space-y-2 text-sm text-white/80">
+            <ul className="space-y-2 text-sm text-white/80 mt-0">
               <li><Link href="/blogs" className="hover:text-white transition-colors">Insights</Link></li>
               <li><Link href="/contact" className="hover:text-white transition-colors">Contact Us</Link></li>
               <li><Link href="/downloads" className="hover:text-white transition-colors">Downloads</Link></li>

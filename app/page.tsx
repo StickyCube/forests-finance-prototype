@@ -10,14 +10,14 @@ const getStartedItems = [
     title: 'Track financial flows',
     desc: 'Follow the money from global banks and investors to companies driving deforestation across seven commodity sectors',
     bg: '#1a3a2a',
-    href: '/data',
+    href: '/data#banks-investors',
   },
   {
     icon: '📊',
     title: 'Assess bank and investor policies',
     desc: 'See how financial institutions score on environmental, social and governance policies linked to forest-risk',
     bg: '#3B6D11',
-    href: '/data',
+    href: '/data#policy-scores',
   },
   {
     icon: '🌍',
@@ -116,17 +116,6 @@ export default function HomePage() {
         >
           TRACKING THE ROLE OF FINANCE IN DEFORESTATION
         </h1>
-        <div className="flex flex-wrap items-baseline gap-3 mb-8">
-          <span
-            className="font-barlow font-extrabold text-[#3B6D11] leading-none"
-            style={{ fontSize: 'clamp(36px, 5vw, 64px)', fontFamily: 'var(--font-barlow)' }}
-          >
-            $450 billion
-          </span>
-          <span className="text-white/80 text-lg leading-snug max-w-xl">
-            in high-risk finance to sectors driving deforestation since the Paris Agreement
-          </span>
-        </div>
         <div className="flex gap-4 flex-wrap">
           <a
             href="/data"
