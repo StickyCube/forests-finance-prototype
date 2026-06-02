@@ -249,7 +249,7 @@ export default function DataPage() {
           className="text-[#1a3a2a] leading-none mb-4"
           style={{ fontFamily: 'var(--font-barlow)', fontWeight: 800, fontSize: 'clamp(52px,7vw,100px)', textTransform: 'uppercase' }}
         >
-          DATA
+          EXPLORE THE DATA
         </h1>
         <div className="border-t-4 border-black mb-8" />
         {/* Commodity toggle */}
