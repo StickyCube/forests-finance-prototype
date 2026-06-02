@@ -9,21 +9,29 @@ const getStartedItems = [
     icon: '🌿',
     title: 'Track financial flows',
     desc: 'Follow the money from global banks and investors to companies driving deforestation across seven commodity sectors',
+    bg: '#1a3a2a',
+    href: '/data/agriculture-forestry',
   },
   {
     icon: '📊',
     title: 'Assess bank and investor policies',
     desc: 'See how financial institutions score on environmental, social and governance policies linked to forest-risk',
+    bg: '#3B6D11',
+    href: '/data/mining',
   },
   {
     icon: '🌍',
     title: 'Connect impacts to communities and forests',
     desc: 'Understand how financial decisions translate into real-world impacts on forests, biodiversity and indigenous rights',
+    bg: '#0f6e56',
+    href: '/blogs?type=impact-case',
   },
   {
     icon: '✊',
     title: 'Join our campaigns to transform finance',
     desc: 'Hold banks accountable and push for binding regulation of finance for forests and biodiversity',
+    bg: '#e87722',
+    href: '/campaigns',
   },
 ]
 
@@ -100,31 +108,24 @@ export default function HomePage() {
 
   return (
     <>
-      {/* ── Change 1: Smaller full-width hero ── */}
+      {/* Hero */}
       <section className="bg-[#1a3a2a] text-white py-16 px-6 lg:px-20">
-        <p className="text-sm uppercase tracking-widest font-semibold text-[#EAF3DE] mb-4">
-          TRACKING THE ROLE OF FINANCE IN DEFORESTATION
-        </p>
         <h1
-          className="font-barlow font-extrabold uppercase leading-none mb-6"
-          style={{ fontSize: 'clamp(52px, 6vw, 90px)' }}
+          className="font-barlow font-extrabold uppercase leading-none mb-8"
+          style={{ fontSize: 'clamp(42px, 5.5vw, 84px)' }}
         >
-          <span className="block text-[#3B6D11]">FINANCE&apos;S</span>
-          <span className="block text-white">ROLE IN DEFORESTATION</span>
+          TRACKING THE ROLE OF FINANCE IN DEFORESTATION
         </h1>
-        <p className="text-white/80 max-w-2xl text-lg leading-relaxed">
-          The Forests &amp; Finance Coalition tracks the financial flows linking global banks and investors to companies driving tropical deforestation across seven commodity sectors.
-        </p>
-        <div className="flex gap-4 mt-8 flex-wrap">
+        <div className="flex gap-4 flex-wrap">
           <a
             href="/data/agriculture-forestry"
-            className="bg-[#3B6D11] text-white px-6 py-3 rounded font-semibold"
+            className="bg-[#3B6D11] text-white px-6 py-3 rounded font-semibold hover:bg-[#2d5409] transition-colors"
           >
             Explore the Data
           </a>
           <a
-            href="/contact"
-            className="border border-white text-white px-6 py-3 rounded font-semibold hover:bg-white/10"
+            href="/campaigns"
+            className="border border-white text-white px-6 py-3 rounded font-semibold hover:bg-white/10 transition-colors"
           >
             Join Our Campaign
           </a>
@@ -153,16 +154,22 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ── Change 2: Get Started with F&F ── */}
+      {/* Get Started */}
       <section className="bg-[#EAF3DE] py-16 px-6 lg:px-20">
-        <h2 className="text-2xl font-bold text-[#1a3a2a] mb-10">Get Started with F&amp;F</h2>
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-8 max-w-5xl">
+        <h2 className="text-2xl font-bold text-[#1a3a2a] mb-10">Get Started with Forests &amp; Finance</h2>
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
           {getStartedItems.map((item) => (
-            <div key={item.title}>
-              <div className="text-2xl mb-2">{item.icon}</div>
-              <p className="font-bold text-[#1a3a2a] mb-1">{item.title}</p>
-              <p className="text-sm text-gray-700 leading-relaxed">{item.desc}</p>
-            </div>
+            <a
+              key={item.title}
+              href={item.href}
+              className="flex flex-col gap-4 p-8 rounded-lg min-h-[280px] transition-opacity hover:opacity-90"
+              style={{ backgroundColor: item.bg }}
+            >
+              <div className="text-3xl">{item.icon}</div>
+              <p className="font-bold text-white text-base leading-snug">{item.title}</p>
+              <p className="text-white/80 text-sm leading-relaxed flex-1">{item.desc}</p>
+              <span className="text-white/60 text-xl mt-auto">→</span>
+            </a>
           ))}
         </div>
       </section>

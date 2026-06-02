@@ -27,7 +27,7 @@ const navItems: NavItem[] = [
     type: 'dropdown', label: 'Latest', items: [
       { label: 'All Insights', href: '/blogs' },
       { label: 'News', href: '/blogs?type=news' },
-      { label: 'Campaigns', href: '/blogs?type=campaign' },
+      { label: 'Campaigns', href: '/campaigns' },
       { label: 'Impact Cases', href: '/blogs?type=impact-case' },
     ],
   },
@@ -121,7 +121,7 @@ export default function Nav() {
             <Link href="/blogs?type=publication" onClick={() => setMenuOpen(false)}>Reports</Link>
             <Link href="/blogs" onClick={() => setMenuOpen(false)}>All Insights</Link>
             <Link href="/blogs?type=news" onClick={() => setMenuOpen(false)}>News</Link>
-            <Link href="/blogs?type=campaign" onClick={() => setMenuOpen(false)}>Campaigns</Link>
+            <Link href="/campaigns" onClick={() => setMenuOpen(false)}>Campaigns</Link>
             <Link href="/blogs?type=impact-case" onClick={() => setMenuOpen(false)}>Impact Cases</Link>
             <Link href="/contact" onClick={() => setMenuOpen(false)}>Contact Us</Link>
           </div>
