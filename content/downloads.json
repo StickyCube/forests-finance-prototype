@@ -1,0 +1,56 @@
+[
+  {
+    "id": "1",
+    "title": "Forest & Finance Database — Full Dataset 2016–2024",
+    "fileType": "CSV",
+    "description": "Complete transaction-level database of financial flows to forest-risk commodity companies. Covers 300+ financial institutions and 350+ companies across all forest-risk sectors.",
+    "topic": "Agriculture & Forestry",
+    "category": "dataset",
+    "date": "2024-11-01"
+  },
+  {
+    "id": "2",
+    "title": "Mining Finance Dataset 2018–2024",
+    "fileType": "CSV",
+    "description": "Lending, underwriting and investment data for companies operating mining concessions in tropical forest regions. Includes company-level breakdowns.",
+    "topic": "Mining",
+    "category": "dataset",
+    "date": "2024-09-15"
+  },
+  {
+    "id": "3",
+    "title": "Soft Commodities Finance Report 2024",
+    "fileType": "PDF",
+    "description": "Annual overview of financial flows to soy, palm oil, cattle and timber companies. Includes ranking of top financiers and trend analysis.",
+    "topic": "Agriculture & Forestry",
+    "category": "report",
+    "date": "2024-10-20"
+  },
+  {
+    "id": "4",
+    "title": "Financial Institution Policy Assessment 2024",
+    "fileType": "PDF",
+    "description": "Scored assessment of 150 financial institutions' no-deforestation policies across all forest-risk sectors. Methodology note included.",
+    "topic": "Agriculture & Forestry",
+    "category": "report",
+    "date": "2024-08-05"
+  },
+  {
+    "id": "5",
+    "title": "Data Collection Methodology",
+    "fileType": "PDF",
+    "description": "Detailed explanation of our data collection process, sources, inclusion criteria, and how financial flows are attributed to companies and sectors.",
+    "topic": "Agriculture & Forestry",
+    "category": "methodology",
+    "date": "2024-11-01"
+  },
+  {
+    "id": "6",
+    "title": "Policy Assessment Scoring Methodology",
+    "fileType": "PDF",
+    "description": "Full methodology for our financial institution policy scoring framework, including indicator definitions, scoring rubrics and aggregation approach.",
+    "topic": "Agriculture & Forestry",
+    "category": "methodology",
+    "date": "2024-08-01"
+  }
+]

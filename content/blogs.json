@@ -1,0 +1,38 @@
+[
+  {
+    "id": "1",
+    "title": "How Major Banks Continue to Finance Amazon Deforestation",
+    "slug": "banks-finance-amazon-deforestation",
+    "date": "2024-11-15",
+    "excerpt": "Despite pledges made at COP26, our latest analysis shows that financial flows to companies linked to Amazon deforestation remain stubbornly high, with $48bn tracked in 2023 alone.",
+    "image": "https://picsum.photos/seed/amazon/800/450",
+    "tags": { "type": "Publications", "topic": "Soft Commodities", "region": "South America" }
+  },
+  {
+    "id": "2",
+    "title": "Palm Oil Finance in Southeast Asia: A 2024 Update",
+    "slug": "palm-oil-finance-southeast-asia-2024",
+    "date": "2024-10-03",
+    "excerpt": "New data reveals that lending to palm oil companies in Indonesia and Malaysia increased by 12% year-on-year, despite voluntary commitments from leading financiers.",
+    "image": "https://picsum.photos/seed/palmoil/800/450",
+    "tags": { "type": "Impact Cases", "topic": "Soft Commodities", "region": "Southeast Asia" }
+  },
+  {
+    "id": "3",
+    "title": "Mining Finance and Forest Loss in the Congo Basin",
+    "slug": "mining-finance-congo-basin",
+    "date": "2024-08-22",
+    "excerpt": "The Congo Basin hosts the world's second-largest tropical forest. Our investigation traces the financial chains connecting European banks to mining concessions eating into its edges.",
+    "image": "https://picsum.photos/seed/congo/800/450",
+    "tags": { "type": "Publications", "topic": "Mining", "region": "Central & West Africa" }
+  },
+  {
+    "id": "4",
+    "title": "The EU Deforestation Regulation: What Financiers Need to Know",
+    "slug": "eu-deforestation-regulation-financiers",
+    "date": "2024-07-11",
+    "excerpt": "The EUDR comes into force in December 2024. We break down what it means for financial institutions with exposure to cattle, soy, palm oil, timber, cocoa, coffee, and rubber.",
+    "image": "https://picsum.photos/seed/eudr/800/450",
+    "tags": { "type": "Campaigns", "topic": "Policy", "region": "Global" }
+  }
+]
