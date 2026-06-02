@@ -1,0 +1,51 @@
+{
+  "banks": [
+    { "name": "JPMorgan", "flag": "🇺🇸", "copper": 5800, "lithium": 2100, "cobalt": 1400, "nickel": 1900, "gold": 3200 },
+    { "name": "Bank of America", "flag": "🇺🇸", "copper": 4900, "lithium": 1800, "cobalt": 1100, "nickel": 1600, "gold": 2800 },
+    { "name": "Scotiabank", "flag": "🇨🇦", "copper": 4200, "lithium": 1500, "cobalt": 900, "nickel": 2100, "gold": 3800 },
+    { "name": "BNP Paribas", "flag": "🇫🇷", "copper": 3800, "lithium": 1100, "cobalt": 800, "nickel": 1400, "gold": 1600 },
+    { "name": "HSBC", "flag": "🇬🇧", "copper": 3400, "lithium": 900, "cobalt": 700, "nickel": 1200, "gold": 2100 },
+    { "name": "Citigroup", "flag": "🇺🇸", "copper": 3100, "lithium": 1400, "cobalt": 1000, "nickel": 1500, "gold": 1900 },
+    { "name": "BMO", "flag": "🇨🇦", "copper": 2800, "lithium": 800, "cobalt": 600, "nickel": 1100, "gold": 2900 },
+    { "name": "BlackRock", "flag": "🇺🇸", "copper": 2400, "lithium": 2800, "cobalt": 1600, "nickel": 1800, "gold": 1200 },
+    { "name": "Capital Group", "flag": "🇺🇸", "copper": 2100, "lithium": 2200, "cobalt": 1200, "nickel": 1400, "gold": 900 },
+    { "name": "Vanguard", "flag": "🇺🇸", "copper": 1900, "lithium": 2600, "cobalt": 1400, "nickel": 1600, "gold": 800 },
+    { "name": "CITIC", "flag": "🇨🇳", "copper": 3600, "lithium": 1900, "cobalt": 1800, "nickel": 2200, "gold": 1400 },
+    { "name": "Bank of China", "flag": "🇨🇳", "copper": 2900, "lithium": 1600, "cobalt": 1500, "nickel": 1900, "gold": 1100 },
+    { "name": "Bradesco", "flag": "🇧🇷", "copper": 1800, "lithium": 600, "cobalt": 400, "nickel": 700, "gold": 2100 },
+    { "name": "Bank Negara Indonesia", "flag": "🇮🇩", "copper": 1200, "lithium": 400, "cobalt": 600, "nickel": 1800, "gold": 600 },
+    { "name": "SMBC", "flag": "🇯🇵", "copper": 2200, "lithium": 700, "cobalt": 500, "nickel": 900, "gold": 1300 }
+  ],
+  "investors": [
+    { "name": "Vanguard", "flag": "🇺🇸", "shares": 9100, "bonds": 2400 },
+    { "name": "BlackRock", "flag": "🇺🇸", "shares": 8400, "bonds": 2100 },
+    { "name": "Capital Group", "flag": "🇺🇸", "shares": 5200, "bonds": 1100 },
+    { "name": "Norges Bank", "flag": "🇳🇴", "shares": 4800, "bonds": 900 },
+    { "name": "State Street", "flag": "🇺🇸", "shares": 3900, "bonds": 700 },
+    { "name": "Fidelity", "flag": "🇺🇸", "shares": 3400, "bonds": 500 },
+    { "name": "T. Rowe Price", "flag": "🇺🇸", "shares": 2900, "bonds": 400 },
+    { "name": "Franklin Templeton", "flag": "🇺🇸", "shares": 2400, "bonds": 600 },
+    { "name": "APG", "flag": "🇳🇱", "shares": 2100, "bonds": 800 },
+    { "name": "Amundi", "flag": "🇫🇷", "shares": 1800, "bonds": 1200 }
+  ],
+  "policyScores": [
+    { "name": "BNP Paribas", "flag": "🇫🇷", "credit": 8600, "investment": 3900, "environment": 61, "social": 55, "governance": 58 },
+    { "name": "HSBC", "flag": "🇬🇧", "credit": 7200, "investment": 3200, "environment": 57, "social": 51, "governance": 54 },
+    { "name": "Scotiabank", "flag": "🇨🇦", "credit": 6800, "investment": 1800, "environment": 52, "social": 48, "governance": 50 },
+    { "name": "JPMorgan", "flag": "🇺🇸", "credit": 5900, "investment": 2400, "environment": 46, "social": 42, "governance": 45 },
+    { "name": "Citigroup", "flag": "🇺🇸", "credit": 5100, "investment": 2100, "environment": 43, "social": 39, "governance": 42 },
+    { "name": "BMO", "flag": "🇨🇦", "credit": 4400, "investment": 1200, "environment": 49, "social": 44, "governance": 47 },
+    { "name": "CITIC", "flag": "🇨🇳", "credit": 3800, "investment": 800, "environment": 28, "social": 24, "governance": 31 },
+    { "name": "Bank of China", "flag": "🇨🇳", "credit": 3200, "investment": 700, "environment": 25, "social": 22, "governance": 28 }
+  ],
+  "riskiestCompanies": [
+    { "name": "Vale", "flag": "🇧🇷", "sector": "Iron Ore / Nickel", "totalFinance": 22100, "risk": "VERY HIGH" },
+    { "name": "Glencore", "flag": "🇨🇭", "sector": "Copper / Cobalt", "totalFinance": 19400, "risk": "VERY HIGH" },
+    { "name": "Freeport-McMoRan", "flag": "🇺🇸", "sector": "Copper / Gold", "totalFinance": 14800, "risk": "HIGH" },
+    { "name": "Anglo American", "flag": "🇬🇧", "sector": "Copper / Platinum", "totalFinance": 12600, "risk": "HIGH" },
+    { "name": "Newmont", "flag": "🇺🇸", "sector": "Gold", "totalFinance": 9800, "risk": "HIGH" },
+    { "name": "Barrick Gold", "flag": "🇨🇦", "sector": "Gold", "totalFinance": 8700, "risk": "HIGH" },
+    { "name": "Norilsk Nickel", "flag": "🇷🇺", "sector": "Nickel / Copper", "totalFinance": 7400, "risk": "VERY HIGH" },
+    { "name": "Lithium Americas", "flag": "🇨🇦", "sector": "Lithium", "totalFinance": 4200, "risk": "HIGH" }
+  ]
+}

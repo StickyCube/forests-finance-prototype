@@ -4,7 +4,7 @@ export default function SoftCommoditiesPage() {
       <div className="bg-[#1a3a2a] text-white py-16 px-4">
         <div className="max-w-7xl mx-auto">
           <p className="text-[#EAF3DE] text-sm font-semibold uppercase tracking-widest mb-3">Context</p>
-          <h1 className="text-4xl font-bold mb-4">Soft Commodities</h1>
+          <h1 className="font-barlow font-extrabold uppercase leading-none mb-4" style={{ fontSize: 'clamp(60px, 7vw, 80px)' }}>Soft Commodities</h1>
           <p className="text-white/70 max-w-2xl leading-relaxed">
             Soy, palm oil, cattle and timber are among the leading drivers of tropical deforestation. This page sets out the key dynamics in how these commodities are produced, traded and financed.
           </p>

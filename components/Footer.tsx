@@ -2,9 +2,9 @@ import Link from 'next/link'
 
 export default function Footer() {
   return (
-    <footer className="bg-[#1a3a2a] text-white mt-auto">
+    <footer className="bg-[#111111] text-white mt-auto">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           <div>
             <p className="font-bold text-lg mb-2">Forests &amp; Finance</p>
             <p className="text-white/70 text-sm leading-relaxed">
@@ -12,15 +12,28 @@ export default function Footer() {
             </p>
           </div>
           <div>
-            <p className="font-semibold mb-3 text-sm uppercase tracking-widest text-white/60">Pages</p>
+            <p className="font-semibold mb-3 text-sm uppercase tracking-widest text-white/60">Data</p>
             <ul className="space-y-2 text-sm text-white/80">
-              <li><Link href="/blogs" className="hover:text-white transition-colors">Blogs</Link></li>
-              <li><Link href="/downloads" className="hover:text-white transition-colors">Downloads</Link></li>
-              <li><Link href="/about" className="hover:text-white transition-colors">About</Link></li>
-              <li><Link href="/contact" className="hover:text-white transition-colors">Contact</Link></li>
+              <li><Link href="/data/agriculture-forestry" className="hover:text-white transition-colors">Agriculture &amp; Forestry</Link></li>
+              <li><Link href="/data/mining" className="hover:text-white transition-colors">Mining</Link></li>
             </ul>
           </div>
           <div>
+            <p className="font-semibold mb-3 text-sm uppercase tracking-widest text-white/60">Resources</p>
+            <ul className="space-y-2 text-sm text-white/80">
+              <li><Link href="/downloads" className="hover:text-white transition-colors">Downloads</Link></li>
+              <li><Link href="/methodology" className="hover:text-white transition-colors">Methodology</Link></li>
+              <li><Link href="/blogs?type=publication" className="hover:text-white transition-colors">Reports</Link></li>
+            </ul>
+          </div>
+          <div>
+            <p className="font-semibold mb-3 text-sm uppercase tracking-widest text-white/60">Latest</p>
+            <ul className="space-y-2 text-sm text-white/80 mb-6">
+              <li><Link href="/blogs" className="hover:text-white transition-colors">All Insights</Link></li>
+              <li><Link href="/blogs?type=news" className="hover:text-white transition-colors">News</Link></li>
+              <li><Link href="/blogs?type=campaign" className="hover:text-white transition-colors">Campaigns</Link></li>
+              <li><Link href="/blogs?type=impact-case" className="hover:text-white transition-colors">Impact Cases</Link></li>
+            </ul>
             <p className="font-semibold mb-3 text-sm uppercase tracking-widest text-white/60">Follow Us</p>
             <div className="flex gap-4">
               {/* BlueSky */}

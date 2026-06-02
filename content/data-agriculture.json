@@ -1,0 +1,51 @@
+{
+  "banks": [
+    { "name": "MUFG", "flag": "🇯🇵", "beef": 4200, "palmOil": 3100, "timber": 1800, "pulpPaper": 2200, "rubber": 800, "soy": 2900 },
+    { "name": "BNP Paribas", "flag": "🇫🇷", "beef": 3100, "palmOil": 2800, "timber": 1500, "pulpPaper": 1900, "rubber": 600, "soy": 2400 },
+    { "name": "HSBC", "flag": "🇬🇧", "beef": 2800, "palmOil": 3200, "timber": 1200, "pulpPaper": 1600, "rubber": 700, "soy": 2100 },
+    { "name": "Rabobank", "flag": "🇳🇱", "beef": 2200, "palmOil": 1800, "timber": 900, "pulpPaper": 1100, "rubber": 400, "soy": 3100 },
+    { "name": "DBS", "flag": "🇸🇬", "beef": 1100, "palmOil": 2900, "timber": 800, "pulpPaper": 1400, "rubber": 500, "soy": 800 },
+    { "name": "CIMB", "flag": "🇲🇾", "beef": 900, "palmOil": 2700, "timber": 1100, "pulpPaper": 900, "rubber": 600, "soy": 500 },
+    { "name": "Mitsubishi UFJ", "flag": "🇯🇵", "beef": 2100, "palmOil": 1600, "timber": 1300, "pulpPaper": 1700, "rubber": 500, "soy": 1800 },
+    { "name": "Mizuho", "flag": "🇯🇵", "beef": 1900, "palmOil": 1400, "timber": 1100, "pulpPaper": 1500, "rubber": 400, "soy": 1600 },
+    { "name": "SMBC", "flag": "🇯🇵", "beef": 1800, "palmOil": 1300, "timber": 1000, "pulpPaper": 1400, "rubber": 350, "soy": 1500 },
+    { "name": "Bank of China", "flag": "🇨🇳", "beef": 1500, "palmOil": 1200, "timber": 1800, "pulpPaper": 2100, "rubber": 900, "soy": 700 },
+    { "name": "OCBC", "flag": "🇸🇬", "beef": 700, "palmOil": 1900, "timber": 600, "pulpPaper": 800, "rubber": 400, "soy": 400 },
+    { "name": "Scotiabank", "flag": "🇨🇦", "beef": 2400, "palmOil": 800, "timber": 700, "pulpPaper": 600, "rubber": 200, "soy": 1900 },
+    { "name": "JPMorgan", "flag": "🇺🇸", "beef": 2100, "palmOil": 900, "timber": 800, "pulpPaper": 700, "rubber": 250, "soy": 1700 },
+    { "name": "Citigroup", "flag": "🇺🇸", "beef": 1900, "palmOil": 850, "timber": 750, "pulpPaper": 650, "rubber": 200, "soy": 1500 },
+    { "name": "Standard Chartered", "flag": "🇬🇧", "beef": 1100, "palmOil": 1600, "timber": 900, "pulpPaper": 1100, "rubber": 450, "soy": 900 }
+  ],
+  "investors": [
+    { "name": "Vanguard", "flag": "🇺🇸", "shares": 8200, "bonds": 3100 },
+    { "name": "BlackRock", "flag": "🇺🇸", "shares": 7600, "bonds": 2800 },
+    { "name": "Norges Bank", "flag": "🇳🇴", "shares": 4100, "bonds": 1200 },
+    { "name": "Capital Group", "flag": "🇺🇸", "shares": 3800, "bonds": 900 },
+    { "name": "Amundi", "flag": "🇫🇷", "shares": 3200, "bonds": 1800 },
+    { "name": "State Street", "flag": "🇺🇸", "shares": 3000, "bonds": 800 },
+    { "name": "Fidelity", "flag": "🇺🇸", "shares": 2700, "bonds": 600 },
+    { "name": "Allianz GI", "flag": "🇩🇪", "shares": 2200, "bonds": 1100 },
+    { "name": "APG", "flag": "🇳🇱", "shares": 1900, "bonds": 700 },
+    { "name": "PGGM", "flag": "🇳🇱", "shares": 1600, "bonds": 500 }
+  ],
+  "policyScores": [
+    { "name": "BNP Paribas", "flag": "🇫🇷", "credit": 9300, "investment": 4200, "environment": 72, "social": 58, "governance": 65 },
+    { "name": "HSBC", "flag": "🇬🇧", "credit": 8100, "investment": 3800, "environment": 68, "social": 54, "governance": 61 },
+    { "name": "Rabobank", "flag": "🇳🇱", "credit": 7400, "investment": 2100, "environment": 64, "social": 70, "governance": 58 },
+    { "name": "Standard Chartered", "flag": "🇬🇧", "credit": 5100, "investment": 1900, "environment": 55, "social": 49, "governance": 52 },
+    { "name": "DBS", "flag": "🇸🇬", "credit": 4800, "investment": 1200, "environment": 51, "social": 46, "governance": 48 },
+    { "name": "MUFG", "flag": "🇯🇵", "credit": 4200, "investment": 900, "environment": 38, "social": 32, "governance": 41 },
+    { "name": "Citigroup", "flag": "🇺🇸", "credit": 3900, "investment": 1600, "environment": 44, "social": 41, "governance": 47 },
+    { "name": "JPMorgan", "flag": "🇺🇸", "credit": 3600, "investment": 1400, "environment": 40, "social": 38, "governance": 43 }
+  ],
+  "riskiestCompanies": [
+    { "name": "JBS", "flag": "🇧🇷", "sector": "Beef", "totalFinance": 18400, "risk": "VERY HIGH" },
+    { "name": "Wilmar International", "flag": "🇸🇬", "sector": "Palm Oil", "totalFinance": 14200, "risk": "VERY HIGH" },
+    { "name": "Cargill", "flag": "🇺🇸", "sector": "Soy", "totalFinance": 12800, "risk": "HIGH" },
+    { "name": "Asia Pulp & Paper", "flag": "🇮🇩", "sector": "Pulp & Paper", "totalFinance": 9600, "risk": "VERY HIGH" },
+    { "name": "IOI Group", "flag": "🇲🇾", "sector": "Palm Oil", "totalFinance": 8900, "risk": "HIGH" },
+    { "name": "Marfrig", "flag": "🇧🇷", "sector": "Beef", "totalFinance": 7400, "risk": "HIGH" },
+    { "name": "Golden Agri-Resources", "flag": "🇸🇬", "sector": "Palm Oil", "totalFinance": 6800, "risk": "HIGH" },
+    { "name": "APRIL Group", "flag": "🇮🇩", "sector": "Pulp & Paper", "totalFinance": 5900, "risk": "VERY HIGH" }
+  ]
+}

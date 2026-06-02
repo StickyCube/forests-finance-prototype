@@ -13,7 +13,7 @@ type Blog = {
 export default function BlogCard({ blog }: { blog: Blog }) {
   return (
     <div className="bg-white rounded-lg overflow-hidden shadow-sm border border-gray-100 flex flex-col">
-      <div className="relative h-48 w-full">
+      <div className="relative h-[200px] w-full">
         <Image src={blog.image} alt={blog.title} fill className="object-cover" unoptimized />
       </div>
       <div className="p-5 flex flex-col flex-1">
